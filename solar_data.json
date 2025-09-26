@@ -1,0 +1,17 @@
+{
+  "appliances": {
+    "fridge": 150,
+    "tv": 100,
+    "laptop": 60,
+    "iron": 1000,
+    "shower": 3000,
+    "cooker": 2000,
+    "bulb": 10
+  },
+  "batteries": {
+    "lithium_100ah_12v": 1280,
+    "lead_acid_200ah_12v": 2400,
+    "gel_150ah_12v": 1800
+  },
+  "solar_panels": [300, 350, 400, 450, 500]
+}
